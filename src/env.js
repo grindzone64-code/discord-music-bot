@@ -9,10 +9,11 @@ export const config = {
   token: process.env.DISCORD_TOKEN ?? "",
   prefix: process.env.PREFIX || "!",
 
+  // Shoukaku's NodeOption calls the credential `auth`, not `password`.
   lavalink: {
     name: "cloudewave",
     url: `${host}:${port}`,
-    password: process.env.LAVALINK_PASSWORD || "cloudewave.in",
+    auth: process.env.LAVALINK_PASSWORD || "cloudewave.in",
     secure: process.env.LAVALINK_SECURE === "true",
   },
 
